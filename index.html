@@ -32,8 +32,7 @@
   "founder": {
     "@type": "Person",
     "name": "Tayler Bungo",
-    "jobTitle": "Communication Coach & Founder",
-    "sameAs": ["https://www.instagram.com/lol_bungo/", "https://www.instagram.com/twogals_comedy/"]
+    "jobTitle": "Communication Coach & Founder"
   }
 }
 </script>
@@ -189,15 +188,11 @@
   .method .sec-h,.method .center .label{color:#fff;}
   .method .center .label{color:var(--coral-2);}
   .method .intro{color:var(--muted-d);margin-top:16px;}
-  .method-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line-d);}
-  .pillar{padding:38px 30px 34px;border-bottom:1px solid var(--line-d);border-right:1px solid var(--line-d);transition:background .4s var(--ease);}
-  .pillar:nth-child(3n){border-right:none;}
-  .pillar:hover{background:var(--ink-2);}
-  .pillar .tile{width:60px;height:60px;border:1px solid var(--line-d);border-radius:var(--r);display:grid;place-items:center;margin-bottom:24px;}
-  .pillar .tile svg{width:30px;height:30px;stroke:var(--coral-2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-  .pillar .pn{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--coral-2);letter-spacing:.1em;}
-  .pillar h3{font-size:25px;color:#fff;margin:6px 0 12px;}
-  .pillar p{color:var(--muted-d);font-size:15px;line-height:1.6;}
+  .method-list{max-width:760px;margin:54px auto 0;border-top:1px solid var(--line-d);}
+  .mitem{display:flex;align-items:center;gap:22px;padding:22px 8px;border-bottom:1px solid var(--line-d);transition:padding-left .4s var(--ease);}
+  .mitem:hover{padding-left:18px;}
+  .mi{font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--coral-2);flex:none;width:30px;}
+  .mt{font-family:"Bricolage Grotesque";font-weight:700;font-size:clamp(20px,3vw,28px);color:#fff;line-height:1.1;letter-spacing:-.02em;}
 
   /* who for */
   .for-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px;}
@@ -226,6 +221,10 @@
   .watch .sec-h{color:#fff;}
   .watch .label{color:var(--coral-2);}
   .watch .note{color:var(--muted-d);max-width:42ch;margin-top:18px;font-size:15px;}
+  .soon{margin-top:44px;border:1px solid var(--line-d);border-radius:var(--r);padding:48px 36px;text-align:center;background:var(--ink-2);}
+  .soon .live{margin-bottom:18px;}
+  .soon-t{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(26px,4vw,40px);color:#fff;letter-spacing:-.02em;}
+  .soon-p{color:var(--muted-d);margin-top:12px;font-size:15px;}
   .watch-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px;}
   .social{display:flex;align-items:center;gap:16px;padding:24px;border:1px solid var(--line-d);border-radius:var(--r);transition:background .4s var(--ease),transform .4s var(--ease);}
   .social:hover{background:var(--ink-2);transform:translateY(-4px);}
@@ -304,8 +303,7 @@
   @media (max-width:920px){
     .nav-links{display:none;}.nav-cta{display:none;}.burger{display:flex;}
     .hero-grid,.there-grid,.train-grid,.about-grid,.book-grid{grid-template-columns:1fr;gap:40px;}
-    .method-grid,.for-grid,.work-grid,.watch-grid{grid-template-columns:1fr;}
-    .pillar{border-right:none;}
+    .for-grid,.work-grid,.watch-grid{grid-template-columns:1fr;}
     .hero{padding:118px 0 0;}
     .pf{max-width:430px;margin:0 auto;}
     .book-grid .pf{order:-1;}
@@ -356,8 +354,8 @@
       </div>
       <div class="hero-tags">
         <span class="tag">improv-trained</span>
-        <span class="tag">government leadership</span>
-        <span class="tag">certified executive coach</span>
+        <span class="tag">Director-level leadership</span>
+        <span class="tag">Certified Executive Coach</span>
       </div>
     </div>
     <div class="reveal" data-d="1">
@@ -379,7 +377,7 @@
 <section class="hook reveal">
   <div class="wrap">
     <div class="struck"><span>// most coaching prepares you for the plan</span></div>
-    <h2>The real test is what happens <span class="ko">when the plan falls apart.</span></h2>
+    <h2>The real test is how you handle <span class="ko">what you <em>didn't</em> plan for.</span></h2>
   </div>
 </section>
 
@@ -389,19 +387,19 @@
     <div class="reveal">
       <span class="label">// the moment that matters</span>
       <h2 class="sec-h">We've all been there.</h2>
-      <p class="there-intro">You're rolling through your carefully prepared, well-rehearsed talking points when all of a sudden…</p>
+      <p class="there-intro">You're rolling through your carefully prepared, well-rehearsed talking points when…</p>
     </div>
     <div class="reveal" data-d="1">
       <ul class="there-list">
         <li><span class="i">01</span> Someone interrupts you</li>
-        <li><span class="i">02</span> The room shifts</li>
-        <li><span class="i">03</span> You get a question you didn't expect</li>
-        <li><span class="i">04</span> You lose your train of thought</li>
-        <li><span class="i">05</span> You feel yourself rambling, spiraling, or drawing a blank</li>
+        <li><span class="i">02</span> You get a tough question from your audience</li>
+        <li><span class="i">03</span> You lose your train of thought</li>
+        <li><span class="i">04</span> The discussion takes a different direction than you expected</li>
+        <li><span class="i">05</span> You realize you need to pivot to different content</li>
       </ul>
       <div class="there-close">
         <p>These are the moments that decide whether you <b>keep your audience engaged</b> — or lose their trust.</p>
-        <p>And most people are completely untrained for them.</p>
+        <p>And most people are completely unprepared for them.</p>
       </div>
     </div>
   </div>
@@ -438,27 +436,14 @@
     <div class="center reveal">
       <span class="label">// a repeatable system</span>
       <h2 class="sec-h">The Off-Script Method&trade;</h2>
-      <p class="intro">Three trained instincts that take over the moment your plan does not. Built from the stage, the boardroom, and the floor of state government.</p>
+      <p class="intro">A practical, experiential approach to develop:</p>
     </div>
-    <div class="method-grid">
-      <div class="pillar reveal">
-        <div class="tile"><svg viewBox="0 0 24 24"><path d="M12 20V5M12 5l-5 5M12 5l5 5M5 14l-2 2 2 2M19 14l2 2-2 2"/></svg></div>
-        <span class="pn">PILLAR 01</span>
-        <h3>Pivot</h3>
-        <p>Read the shift in the room and change direction without losing the thread — turning the unexpected into your strongest moment.</p>
-      </div>
-      <div class="pillar reveal" data-d="1">
-        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.2"/><path d="M6 21c0-4 2.7-7 6-7s6 3 6 7"/></svg></div>
-        <span class="pn">PILLAR 02</span>
-        <h3>Presence</h3>
-        <p>Stay grounded when the stakes spike. Calm your nervous system, hold the silence, and stay present instead of performing.</p>
-      </div>
-      <div class="pillar reveal" data-d="2">
-        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4"/><path d="M7.5 7.5a6 6 0 000 9M16.5 7.5a6 6 0 010 9M4.5 4.5a10 10 0 000 15M19.5 4.5a10 10 0 010 15"/></svg></div>
-        <span class="pn">PILLAR 03</span>
-        <h3>Projection</h3>
-        <p>Land the message and command the room — fielding tough questions and keeping the audience with you from open to close.</p>
-      </div>
+    <div class="method-list">
+      <div class="mitem reveal"><span class="mi">01</span><span class="mt">Adaptability in real-time</span></div>
+      <div class="mitem reveal" data-d="1"><span class="mi">02</span><span class="mt">Clarity under pressure</span></div>
+      <div class="mitem reveal" data-d="2"><span class="mi">03</span><span class="mt">Presence amidst shifting conversations</span></div>
+      <div class="mitem reveal"><span class="mi">04</span><span class="mt">Composure during challenging moments</span></div>
+      <div class="mitem reveal" data-d="1"><span class="mi">05</span><span class="mt">Confidence in any context</span></div>
     </div>
   </div>
 </section>
@@ -469,22 +454,22 @@
     <div class="center reveal">
       <span class="label">// any industry, one common moment</span>
       <h2 class="sec-h">Built for the people in the hot seat.</h2>
-      <p class="there-intro" style="margin:18px auto 0;max-width:44ch;text-align:center;">If your next big moment includes a live audience and a Q&amp;A, this is for you.</p>
+      <p class="there-intro" style="margin:18px auto 0;max-width:50ch;text-align:center;">If your next opportunity includes a live audience, no matter how big or small, this is for you.</p>
     </div>
     <div class="for-grid">
       <div class="for-card reveal">
         <div class="top"><span class="scene">the pitch</span><h3>Pitching to the people who can say yes</h3></div>
-        <p>You're presenting your film to producers, your round to investors, your idea to the people who fund it. The deck is tight — but the questions decide it.</p>
+        <p>You're pitching a pilot show to producers, your business venture to potential investors, or any idea to the people who can fund it. The deck is tight — but your ability to answer their questions decides it.</p>
         <div class="bar"></div>
       </div>
       <div class="for-card reveal" data-d="1">
-        <div class="top"><span class="scene">the boardroom</span><h3>Presenting when leadership is watching</h3></div>
-        <p>A board meeting, a conference keynote, an all-hands. You know the material cold — you just need to own the room when it doesn't go to plan.</p>
+        <div class="top"><span class="scene">the big meeting</span><h3>Presenting to important stakeholders</h3></div>
+        <p>You're presenting at a board meeting, giving a conference keynote, or delivering big news to your team. You know the material — you just need to own the room, no matter the response.</p>
         <div class="bar"></div>
       </div>
       <div class="for-card reveal" data-d="2">
         <div class="top"><span class="scene">the spotlight</span><h3>Any high-stakes moment, unscripted</h3></div>
-        <p>A panel, a media hit, a town hall, a tough negotiation. The prep got you in the door. Staying sharp when it goes off-script gets you the win.</p>
+        <p>You're on a panel, hosting a town hall, preparing for a tough negotiation, or have a media interview. You know what you want to convey — but can you stay on message with so many unknowns?</p>
         <div class="bar"></div>
       </div>
     </div>
@@ -502,13 +487,13 @@
     </div>
     <div class="reveal">
       <span class="label">// meet tayler bungo</span>
-      <h2 class="sec-h">I've spent my career in the moments that don't go to plan.</h2>
-      <p>I combine three worlds most coaches never touch: years of <b>improv</b> performing live without a net, a career as a <b>director in state government</b> navigating high-pressure rooms, and a <b>certified executive coaching</b> practice. That mix is the whole point — because real communication isn't recited, it's responded.</p>
-      <p>I built the Off-Script Method to give you what rehearsal alone can't: the instinct to stay clear, present, and in command when the moment turns.</p>
+      <h2 class="sec-h">I've spent my career in high-pressure moments without a script.</h2>
+      <p>I combine deep experience from three worlds that most coaches never touch: <b>Director-level government leadership</b>, <b>Executive Coaching</b>, and live, <b>improvisational comedy</b>.</p>
+      <p>I blend principles from these three areas in a framework called <b>The Off-Script Method&trade;</b>, which focuses on developing key skills that set industry leaders apart: adaptability, presence, clarity, and composure. I work with clients who want to excel in the hot seat. My clients don't just become more polished presenters — they stand out as masterful communicators who are confident, dynamic, and grounded under any circumstance they find themselves in.</p>
       <div class="creds">
-        <div class="cred"><div class="h">Improv &amp; Comedy</div><div class="d">Years performing and thinking live, on stage, with no script.</div></div>
-        <div class="cred"><div class="h">Government Director</div><div class="d">High-stakes rooms where the stakes were real and public.</div></div>
-        <div class="cred"><div class="h">Certified Coach</div><div class="d">Executive coaching certification grounded in real practice.</div></div>
+        <div class="cred"><div class="h">Improv &amp; Comedy</div><div class="d">Years performing live, on stage, without a script.</div></div>
+        <div class="cred"><div class="h">Government Director</div><div class="d">High-stakes rooms with public presentations.</div></div>
+        <div class="cred"><div class="h">Certified Executive Coach</div><div class="d">Certification in results-driven coaching for today's industry leaders.</div></div>
       </div>
     </div>
   </div>
@@ -520,19 +505,12 @@
     <div class="reveal">
       <span class="label">// see it in action</span>
       <h2 class="sec-h">I practice what I coach — live.</h2>
-      <p class="note">The best proof that I can think on my feet? I do it for fun. Catch me performing improv and comedy, completely unscripted.</p>
+      <p class="note">The best proof that I can think on my feet? I do practice what I teach. Catch me in my unscripted series online — coming soon.</p>
     </div>
-    <div class="watch-grid">
-      <a class="social reveal" href="https://www.instagram.com/lol_bungo/" target="_blank" rel="noopener">
-        <span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></span>
-        <span><div class="h">Comedy &amp; Improv</div><div class="u">@lol_bungo</div></span>
-        <span class="go">↗</span>
-      </a>
-      <a class="social reveal" data-d="1" href="https://www.instagram.com/twogals_comedy/" target="_blank" rel="noopener">
-        <span class="ig"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></span>
-        <span><div class="h">Two Gals Comedy</div><div class="u">@twogals_comedy</div></span>
-        <span class="go">↗</span>
-      </a>
+    <div class="soon reveal">
+      <span class="live"><span class="dot"></span> Coming soon</span>
+      <div class="soon-t">Unscripted — the series</div>
+      <p class="soon-p">Real, off-the-cuff communication in action. Launching soon.</p>
     </div>
   </div>
 </section>
@@ -543,30 +521,29 @@
     <div class="center reveal">
       <span class="label">// ways to work together</span>
       <h2 class="sec-h">Let's find the right fit.</h2>
-      <p class="there-intro" style="margin:18px auto 0;max-width:46ch;text-align:center;">Every engagement starts with a free call so we can map your moment before we map a plan.</p>
+      <p class="there-intro" style="margin:18px auto 0;max-width:50ch;text-align:center;">Every engagement starts with a free call where we can discuss your goals and how I can help.</p>
     </div>
     <div class="work-grid">
       <div class="plan reveal">
         <span class="pk">one to one</span>
         <h3>Private Coaching</h3>
-        <p>Focused 1:1 coaching built around a specific high-stakes moment — a pitch, a keynote, a board presentation, a Q&amp;A you can't afford to fumble.</p>
+        <p>One-to-one coaching tailored to you.</p>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Personalized to your exact scenario</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Live, pressure-tested practice</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> The full Off-Script Method</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Personalized assessment and strategy</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Multiple live sessions with real-time feedback</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Complete Off-Script Method framework</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Build skills to remain agile, present, and confident in any context</li>
         </ul>
-        <div class="foot">// discussed on your free call</div>
       </div>
       <div class="plan reveal" data-d="1">
         <span class="pk">for teams</span>
-        <h3>Workshops &amp; Team Training</h3>
+        <h3>Off-Script Group Labs</h3>
         <p>Bring the Off-Script Method to your leadership team, department, or organization in an interactive, hands-on session.</p>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Interactive, improv-based exercises</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Built for real presentation pressure</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Scaled to your group size</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Interactive, group exercises</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Real-time simulation training</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg> Build skills for real scenarios: sales proposals, executive meetings, stakeholder conversations, Q&amp;A discussions, presentations</li>
         </ul>
-        <div class="foot">// discussed on your free call</div>
       </div>
     </div>
   </div>
@@ -636,7 +613,6 @@
         <a href="#method">The Method</a>
         <a href="#for">Who It's For</a>
         <a href="#about">About</a>
-        <a href="https://www.instagram.com/lol_bungo/" target="_blank" rel="noopener">Instagram</a>
         <a href="#book">Book a Call</a>
       </div>
     </div>

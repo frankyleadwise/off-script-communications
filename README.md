@@ -3,7 +3,7 @@
 Landing page for Tayler Bungo — high-stakes communication & public-speaking coaching
 (the Off-Script Method™). Static single-page site, deployed via GitHub Pages.
 
-**Live:** https://frankyleadwise.github.io/off-script-communications/
+**Live:** https://off-scriptcommunications.com/
 
 ## Design
 "Stage Light" direction — light base, bold Bricolage Grotesque display, hot coral accent,

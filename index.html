@@ -566,9 +566,12 @@
       <div class="form-card">
         <div class="fh">Request your free call</div>
         <div class="fsub">I'll reach out personally to find a time.</div>
-        <form id="callForm" action="https://formspree.io/f/REPLACE_FORM_ID" method="POST" novalidate>
-          <input type="text" class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <form id="callForm" action="#" method="POST" novalidate>
+          <input type="text" class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <input type="hidden" name="_subject" value="New exploratory call request — Off-Script Communications" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_autoresponse" value="Thanks for reaching out to Off-Script Communications! I've received your note and I'll personally be in touch within one business day to set up your free call. — Tayler" />
           <div class="field">
             <label for="name">Name</label>
             <input type="text" id="name" name="name" autocomplete="name" required />
@@ -663,7 +666,7 @@
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (form._gotcha.value) return;                 // honeypot tripped
+    if (form._honey.value) return;                  // honeypot tripped
     statusEl.classList.remove('show','error'); statusEl.textContent = '';
 
     const name = document.getElementById('name');
@@ -678,13 +681,15 @@
     }
 
     submitBtn.disabled = true; submitBtn.textContent = 'Sending…';
+    const _e = ['taylerbungocolon', 'gmail', 'com'];
+    const endpoint = 'https://formsubmit.co/ajax/' + _e[0] + '@' + _e[1] + '.' + _e[2];
     try {
-      const res = await fetch(form.action, { method:'POST', body:new FormData(form), headers:{'Accept':'application/json'} });
-      if (res.ok){
+      const res = await fetch(endpoint, { method:'POST', body:new FormData(form), headers:{'Accept':'application/json'} });
+      const data = await res.json().catch(()=>({}));
+      if (res.ok && String(data.success) === 'true'){
         form.style.display = 'none'; successEl.classList.add('show');
       } else {
-        const data = await res.json().catch(()=>({}));
-        statusEl.textContent = (data.errors && data.errors[0] && data.errors[0].message) || 'Something went wrong — please email me directly.';
+        statusEl.textContent = data.message || 'Something went wrong — please try again, or email Tayler directly.';
         statusEl.classList.add('show','error');
         submitBtn.disabled = false; submitBtn.textContent = 'Request my free call';
       }

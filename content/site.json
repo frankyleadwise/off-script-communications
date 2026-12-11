@@ -11,7 +11,7 @@
       "fields": {
         "os_seo_title": "Off-Script Communications | Tayler Bungo — High-Stakes Communication Coaching",
         "hero_image": "assets/hero.jpg",
-        "train_image": "assets/train.jpg",
+        "train_image": "assets/train-virtual.jpg",
         "hero_eyebrow": "",
         "hero_struck": "",
         "hero_h1": "You're the expert. I make sure you can prove it <span class=\"ko\">— live.</span><span class=\"cursor\"></span>",
@@ -56,10 +56,17 @@
         "work_h2": "Let's find the right fit.",
         "work_intro": "Every engagement starts with a free call where we can discuss your goals and whether we're a good fit.",
         "book_h2": "Your next big moment <span class=\"ko\">is coming.</span>",
-        "book_sub": "Let's make sure you're ready for the part you can't rehearse. Tell me a little about it and I'll be in touch."
+        "book_sub": "Let's make sure you're ready for the part you can't rehearse. Tell me a little about it and I'll be in touch.",
+        "about_image": "assets/about.jpg"
       },
       "blocks": [],
-      "locked": true
+      "locked": true,
+      "hiddenSections": [
+        "problem",
+        "method",
+        "watch",
+        "work"
+      ]
     }
   ],
   "posts": [],

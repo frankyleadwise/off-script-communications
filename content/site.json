@@ -76,5 +76,6 @@
     "nav": "Journal",
     "heading": "Journal",
     "intro": ""
-  }
+  },
+  "offline": true
 }
